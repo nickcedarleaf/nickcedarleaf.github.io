@@ -1,0 +1,2 @@
+Heliotopes 0.9.4 — Geoapify field test
+Upload all files to existing HTTPS origin. Export your universe first. In Discover settings enter a Geoapify browser API key restricted to your website origin/referrer. Never use a server secret. Full category search restored, radius 2/5/10/25 miles. No shared cache or backend yet; existing local storage retained. Saved discoveries include provider categories, not AI enrichment. Live API requires your key.
